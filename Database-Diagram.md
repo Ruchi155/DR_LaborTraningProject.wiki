@@ -1,0 +1,1 @@
+[Database_Diagram](https://lucid.app/lucidchart/9c620fd4-545c-4f26-a60a-12ce04e111ca/edit?beaconFlowId=FD7DDA352E64BA6E&page=0_0#\)
