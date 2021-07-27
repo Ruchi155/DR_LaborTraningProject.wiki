@@ -9,3 +9,8 @@ Database Diagram that shows the relationship between the different tables.
 Project Flow Diagram
 
 ![](https://i.imgur.com/exZfNbo.png)
+
+
+Entity Relationship Diagram
+
+![](https://i.imgur.com/ozQcm8A.png)
