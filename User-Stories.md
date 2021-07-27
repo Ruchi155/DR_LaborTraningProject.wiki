@@ -3,11 +3,11 @@ USER STORIES:
 Tuesday 7/27/21
 
 User Story                                               Acceptance Criteria:
-* As a contractor I want to view timecards               
+*As a contractor I want to view timecards               
 
 1. Access timecard data from timecard API
 
-* As a contractor I want to create and save timecard     
+*As a contractor I want to create and save timecard     
 
 1. Access timecard data from timecard API
 2. Access job data from job api
