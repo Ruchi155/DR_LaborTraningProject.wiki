@@ -38,10 +38,12 @@ Day 2 Ruchi
 	mockito and junit testing for admin and contractor apis
 	Admin view
 	contractor mockito and junit testing
+
 Day 2 Austin
 	mockito and junit testing for job, machine, and timecard
 	contractor view
 	contractor mockito and junit testing 
+
 Thursday
 Day 3 Ruchi
 	EC2 server setup
