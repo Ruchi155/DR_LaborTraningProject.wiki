@@ -1,14 +1,19 @@
 Monday
+
 Day 0 Ruchi
+
 	Set up github repo
 	Creating project flow diagram
 
 Day 0 Austin
+
 	Creating ER diagram
 	Creating DB diagram
 
 Tuesday
+
 Day 1 Ruchi
+
 	RDS database creation
 	contractor bean creation
 	admin bean creation
@@ -20,6 +25,7 @@ Day 1 Ruchi
 	contractor api
 	
 Day 1 Austin	
+
 	job bean creation
 	job repo
 	job service
@@ -34,18 +40,23 @@ Day 1 Austin
 	timecard api
 	
 Wednesday
+
 Day 2 Ruchi
+
 	mockito and junit testing for admin and contractor apis
 	Admin view
 	contractor mockito and junit testing
 
 Day 2 Austin
+
 	mockito and junit testing for job, machine, and timecard
 	contractor view
 	contractor mockito and junit testing 
 
 Thursday
+
 Day 3 Ruchi
+
 	EC2 server setup
 	IAM setup
 	VPC setup
@@ -53,18 +64,27 @@ Day 3 Ruchi
 	route 53 mapping
 
 Day 3 Austin
+
 	Spring security and session management impl
 	
 Friday
+
 Day 4 Ruchi
+
 	AOP / css styling
+
 Day 4 Austin
+
 	Jenkins pipeline for deployment to Ec2 server from git
 	Jenkins pipeline for dockerimage
 Monday
+
 Day 5 Ruchi
+
 	Docker image final creation / finishing project
+
 Day 5 Austin
+
 	css styling / finishing 
 
 
