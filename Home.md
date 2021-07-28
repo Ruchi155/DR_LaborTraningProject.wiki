@@ -2,7 +2,7 @@ Welcome to the DR_LaborTraningProject wiki!
 
 
 Database Diagram that shows the relationship between the different tables.
-![](https://i.imgur.com/NwJpKK7.png)
+![](https://i.imgur.com/FZ5CoTK.png)
 
 
 
