@@ -13,4 +13,4 @@ Project Flow Diagram
 
 Entity Relationship Diagram
 
-![](https://i.imgur.com/ozQcm8A.png)
+![](https://i.imgur.com/2gKNmyD.png)
